@@ -429,16 +429,26 @@ footer {
   line-height: 2.1;
 }
 footer form {
-  display: flex;
-  align-items: baseline;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
   gap: 8px;
-  flex-wrap: wrap;
 }
 footer label {
-  flex: 1;
+  margin: 0;
+}
+footer input[type="email"],
+footer form .primary {
+  display: block;
+  height: var(--control);
+  padding-block: 0;
+}
+footer form .primary {
+  padding-inline: 16px;
 }
 footer [role="status"] {
-  flex-basis: 100%;
+  grid-column: 1 / -1;
+  margin: 0;
 }
 footer address {
   margin-block: 12px;
