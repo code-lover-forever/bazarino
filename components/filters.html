@@ -1,0 +1,156 @@
+<aside class="offcanvas-lg offcanvas-start" id="filters" aria-label="فیلترها" tabindex="-1">
+  <div class="offcanvas-body">
+    <div class="heading">
+      <h2>فیلترها</h2>
+      <a href="../shop.html">پاک کردن همه</a>
+      <button
+        type="button"
+        class="icon d-lg-none"
+        data-bs-dismiss="offcanvas"
+        data-bs-target="#filters"
+        aria-label="بستن"
+      >
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+    <label>
+      جستجو در نتایج
+      <input name="q" type="search">
+    </label>
+    <details open>
+      <summary>گروه کالا</summary>
+      <label>
+        دسته‌بندی
+        <select name="cat">
+          <option value="">همه</option>
+          <option>موبایل</option>
+          <option>لپ‌تاپ</option>
+          <option>صوتی و تصویری</option>
+          <option>ساعت هوشمند</option>
+          <option>مد و پوشاک</option>
+          <option>کیف و اکسسوری</option>
+          <option>زیبایی و سلامت</option>
+          <option>خانه و آشپزخانه</option>
+        </select>
+      </label>
+      <label>
+        نوع محصول
+        <select name="sub">
+          <option value="">همه</option>
+          <option>گوشی</option>
+          <option>لپ‌تاپ</option>
+          <option>هدفون</option>
+          <option>ساعت</option>
+          <option>کفش</option>
+          <option>کیف</option>
+          <option>ادوپرفیوم</option>
+          <option>اسپرسوساز</option>
+          <option>اسپیکر</option>
+          <option>هندزفری</option>
+          <option>دوربین</option>
+          <option>کوله‌پشتی</option>
+          <option>مخلوط‌کن</option>
+          <option>عینک</option>
+          <option>فلاسک</option>
+        </select>
+      </label>
+      <label>
+        برند
+        <select name="brand">
+          <option value="">همه</option>
+          <option>اپل</option>
+          <option>ایسوس</option>
+          <option>سونی</option>
+          <option>نایک</option>
+          <option>چرم مشهد</option>
+          <option>گوچی</option>
+          <option>دلونگی</option>
+          <option>جی بی ال</option>
+          <option>سامسونگ</option>
+          <option>فیلیپس</option>
+          <option>ری‌بن</option>
+          <option>استنلی</option>
+        </select>
+      </label>
+    </details>
+    <details>
+      <summary>قیمت (تومان)</summary>
+      <label>
+        از
+        <input type="text" name="min" inputmode="numeric">
+      </label>
+      <label>
+        تا
+        <input type="text" name="max" inputmode="numeric">
+      </label>
+    </details>
+    <details>
+      <summary>ویژگی‌ها</summary>
+      <label>
+        رنگ
+        <select name="color">
+          <option value="">همه</option>
+          <option>تیتانیومی</option>
+          <option>مشکی</option>
+          <option>نقره‌ای</option>
+          <option>کرم</option>
+          <option>نارنجی</option>
+          <option>سبز</option>
+          <option>صورتی</option>
+          <option>سفید</option>
+          <option>آبی</option>
+          <option>قهوه‌ای</option>
+          <option>قرمز</option>
+        </select>
+      </label>
+      <label>
+        اندازه
+        <select name="size">
+          <option value="">همه</option>
+          <option>۴۰</option>
+          <option>۴۱</option>
+          <option>۴۲</option>
+        </select>
+      </label>
+      <label>
+        مشخصات
+        <select name="spec">
+          <option value="">همه</option>
+          <option>۱۲۸ گیگابایت</option>
+          <option>رم ۱۶ گیگابایت</option>
+          <option>حذف نویز فعال</option>
+          <option>نمایشگر ۴۹ میلی‌متری</option>
+          <option>زیره انعطاف‌پذیر</option>
+          <option>چرم طبیعی</option>
+          <option>۱۰۰ میلی‌لیتر</option>
+          <option>فشار ۱۵ بار</option>
+          <option>ضد آب</option>
+          <option>حسگر فول فریم</option>
+          <option>ظرفیت ۲۲ لیتر</option>
+          <option>۲۵۶ گیگابایت</option>
+          <option>توان ۸۰۰ وات</option>
+          <option>محافظ فرابنفش</option>
+          <option>گنجایش یک لیتر</option>
+        </select>
+      </label>
+      <label>
+        حداقل امتیاز
+        <select name="rate">
+          <option value="">همه</option>
+          <option>۴</option>
+          <option>۴٫۵</option>
+          <option>۴٫۸</option>
+        </select>
+      </label>
+    </details>
+    <label>
+      <input type="checkbox" name="available" value="1">
+      فقط موجود
+    </label>
+    <label>
+      <input type="checkbox" name="off" value="1">
+      فقط تخفیف‌دار
+    </label>
+    <button class="primary" type="submit">اعمال فیلترها</button>
+  </div>
+</aside>

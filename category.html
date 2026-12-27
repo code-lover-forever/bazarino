@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>دسته‌بندی محصولات | بازارینو</title>
+    <meta
+      name="description"
+      content="دسته‌بندی محصولات در فروشگاه اینترنتی بازارینو، راهنمای خرید و انتخاب کالاهای دیجیتال، خانه و پوشاک."
+>
+    <meta property="og:title" content="دسته‌بندی محصولات | بازارینو">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- DJANGO: canonical, og:image, verified Product / Article JSON-LD -->
+    <link rel="icon" href="./static/shop/images/logo.svg">
+    <link rel="preload" href="./static/shop/fonts/Vazir.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./static/shop/vendor/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="./static/shop/vendor/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./static/shop/css/variables.css">
+    <link rel="stylesheet" href="./static/shop/css/base.css">
+    <link rel="stylesheet" href="./static/shop/css/store.css">
+    <link rel="stylesheet" href="./static/shop/css/responsive.css">
+    <script defer src="./static/shop/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./static/shop/js/main.js"></script>
+  </head>
+  <body id="top" data-page="listing">
+    <a class="visually-hidden-focusable" href="#content">پرش به محتوا</a>
+    <!-- DJANGO INCLUDE: header -->
+    <div class="announce">
+      <i class="bi bi-truck" aria-hidden="true"></i>
+      ارسال رایگان برای خریدهای بالای ۲ میلیون تومان
+      <button type="button" class="icon" data-act="dismiss" aria-label="بستن اعلان" title="بستن اعلان">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+    <header>
+      <div class="wrap top">
+        <button type="button" class="icon mob" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-label="منو">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <a class="logo" href="./index.html">
+          <img src="./static/shop/images/logo.svg" width="45" height="45" alt="">
+          بازارینو
+        </a>
+        <form class="search" action="./search-results.html" method="get" role="search">
+          <button type="submit" class="icon" aria-label="جستجو">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </button>
+          <input
+            type="search"
+            name="q"
+            placeholder="جستجو در محصولات، برندها و دسته‌بندی‌ها..."
+            aria-label="جستجوی کالا"
+            autocomplete="off"
+>
+          <div class="suggest" hidden></div>
+        </form>
+        <div class="dropdown">
+          <button
+            type="button"
+            class="user"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+            aria-label="حساب کاربری"
+          >
+            <i class="bi bi-person" aria-hidden="true"></i>
+            <span>
+              ورود
+              <em>|</em>
+              ثبت‌نام
+            </span>
+          </button>
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="./login.html">ورود</a>
+            <a class="dropdown-item" href="./register.html">ثبت‌نام</a>
+            <a class="dropdown-item" href="./account/dashboard.html">حساب کاربری</a>
+          </div>
+        </div>
+        <a class="icon" aria-label="علاقه‌مندی‌ها" href="./wishlist.html">
+          <i class="bi bi-heart" aria-hidden="true"></i>
+        </a>
+        <button
+          type="button"
+          class="icon cart-button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#bag"
+          aria-label="سبد خرید"
+        >
+          <i class="bi bi-bag" aria-hidden="true"></i>
+          <span data-count>۰</span>
+        </button>
+      </div>
+    </header>
+    <nav aria-label="منوی اصلی" class="wrap desktop">
+      <button type="button" data-act="mega" aria-expanded="false">
+        <i class="bi bi-list" aria-hidden="true"></i>
+        دسته‌بندی کالاها
+        <i class="bi bi-chevron-down" aria-hidden="true"></i>
+      </button>
+      <div class="mega" hidden>
+        <div>
+          <a href="./category.html?cat=موبایل">
+            <i class="bi bi-phone" aria-hidden="true"></i>
+            موبایل
+          </a>
+          <a href="./shop.html?sub=گوشی">گوشی اپل</a>
+          <a href="./shop.html?sub=گوشی">گوشی سامسونگ</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=لپ‌تاپ">
+            <i class="bi bi-laptop" aria-hidden="true"></i>
+            لپ‌تاپ
+          </a>
+          <a href="./shop.html?sub=لپ‌تاپ">لپ‌تاپ ایسوس</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=صوتی و تصویری">
+            <i class="bi bi-headphones" aria-hidden="true"></i>
+            صوتی و تصویری
+          </a>
+          <a href="./shop.html?sub=هدفون">هدفون سونی</a>
+          <a href="./shop.html?sub=اسپیکر">اسپیکر جی بی ال</a>
+          <a href="./shop.html?sub=هندزفری">هندزفری اپل</a>
+          <a href="./shop.html?sub=دوربین">دوربین سونی</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=ساعت هوشمند">
+            <i class="bi bi-smartwatch" aria-hidden="true"></i>
+            ساعت هوشمند
+          </a>
+          <a href="./shop.html?sub=ساعت">ساعت اپل</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=مد و پوشاک">
+            <i class="bi bi-person" aria-hidden="true"></i>
+            مد و پوشاک
+          </a>
+          <a href="./shop.html?sub=کفش">کفش نایک</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=کیف و اکسسوری">
+            <i class="bi bi-handbag" aria-hidden="true"></i>
+            کیف و اکسسوری
+          </a>
+          <a href="./shop.html?sub=کیف">کیف چرم مشهد</a>
+          <a href="./shop.html?sub=کوله‌پشتی">کوله‌پشتی نایک</a>
+          <a href="./shop.html?sub=عینک">عینک ری‌بن</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=زیبایی و سلامت">
+            <i class="bi bi-flower1" aria-hidden="true"></i>
+            زیبایی و سلامت
+          </a>
+          <a href="./shop.html?sub=ادوپرفیوم">ادوپرفیوم گوچی</a>
+        </div>
+        <div>
+          <a href="./category.html?cat=خانه و آشپزخانه">
+            <i class="bi bi-house" aria-hidden="true"></i>
+            خانه و آشپزخانه
+          </a>
+          <a href="./shop.html?sub=اسپرسوساز">اسپرسوساز دلونگی</a>
+          <a href="./shop.html?sub=مخلوط‌کن">مخلوط‌کن فیلیپس</a>
+          <a href="./shop.html?sub=فلاسک">فلاسک استنلی</a>
+        </div>
+        <a class="campaign" href="./shop.html?off=1">
+          تخفیف‌های فصل
+          <i class="bi bi-arrow-left" aria-hidden="true"></i>
+        </a>
+      </div>
+      <a class="hot" href="./shop.html?off=1">
+        <i class="bi bi-lightning-charge-fill" aria-hidden="true"></i>
+        پیشنهادهای ویژه
+      </a>
+      <a href="./shop.html?sort=sales">پرفروش‌ترین‌ها</a>
+      <a href="./shop.html?sort=new">جدیدترین‌ها</a>
+      <a href="./index.html#brands">برندها</a>
+      <a href="./blog/index.html">مجله بازارینو</a>
+      <a href="./pages/contact.html">تماس با ما</a>
+      <a class="support" href="tel:02191000000">
+        <bdi>۰۲۱‑۹۱۰۰۰۰۰۰</bdi>
+        <i class="bi bi-headset" aria-hidden="true"></i>
+      </a>
+    </nav>
+    <aside class="offcanvas offcanvas-start" id="menu" tabindex="-1" aria-label="منوی فروشگاه">
+      <div class="offcanvas-body">
+        <button type="button" class="icon" data-act="close" aria-label="بستن" title="بستن">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+        <a class="logo" href="./index.html">
+          <img src="./static/shop/images/logo.svg" width="45" height="45" alt="">
+          بازارینو
+        </a>
+        <a href="./shop.html">همه محصولات</a>
+        <details>
+          <summary>موبایل</summary>
+          <a href="./category.html?cat=موبایل">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=گوشی">گوشی</a>
+          <a href="./shop.html?sub=گوشی">گوشی</a>
+        </details>
+        <details>
+          <summary>لپ‌تاپ</summary>
+          <a href="./category.html?cat=لپ‌تاپ">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=لپ‌تاپ">لپ‌تاپ</a>
+        </details>
+        <details>
+          <summary>صوتی و تصویری</summary>
+          <a href="./category.html?cat=صوتی و تصویری">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=هدفون">هدفون</a>
+          <a href="./shop.html?sub=اسپیکر">اسپیکر</a>
+          <a href="./shop.html?sub=هندزفری">هندزفری</a>
+          <a href="./shop.html?sub=دوربین">دوربین</a>
+        </details>
+        <details>
+          <summary>ساعت هوشمند</summary>
+          <a href="./category.html?cat=ساعت هوشمند">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=ساعت">ساعت</a>
+        </details>
+        <details>
+          <summary>مد و پوشاک</summary>
+          <a href="./category.html?cat=مد و پوشاک">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=کفش">کفش</a>
+        </details>
+        <details>
+          <summary>کیف و اکسسوری</summary>
+          <a href="./category.html?cat=کیف و اکسسوری">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=کیف">کیف</a>
+          <a href="./shop.html?sub=کوله‌پشتی">کوله‌پشتی</a>
+          <a href="./shop.html?sub=عینک">عینک</a>
+        </details>
+        <details>
+          <summary>زیبایی و سلامت</summary>
+          <a href="./category.html?cat=زیبایی و سلامت">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=ادوپرفیوم">ادوپرفیوم</a>
+        </details>
+        <details>
+          <summary>خانه و آشپزخانه</summary>
+          <a href="./category.html?cat=خانه و آشپزخانه">همه محصولات این گروه</a>
+          <a href="./shop.html?sub=اسپرسوساز">اسپرسوساز</a>
+          <a href="./shop.html?sub=مخلوط‌کن">مخلوط‌کن</a>
+          <a href="./shop.html?sub=فلاسک">فلاسک</a>
+        </details>
+        <a class="hot" href="./shop.html?off=1">
+          <i class="bi bi-lightning-charge-fill" aria-hidden="true"></i>
+          پیشنهادهای ویژه
+        </a>
+        <a href="./shop.html?sort=sales">پرفروش‌ترین‌ها</a>
+        <a href="./shop.html?sort=new">جدیدترین‌ها</a>
+        <a href="./index.html#brands">برندها</a>
+        <a href="./blog/index.html">مجله بازارینو</a>
+        <a href="./pages/contact.html">تماس با ما</a>
+        <a href="./account/dashboard.html">حساب کاربری</a>
+        <a href="./wishlist.html">علاقه‌مندی‌ها</a>
+      </div>
+    </aside>
+    <aside id="bag" tabindex="-1" class="offcanvas offcanvas-end" aria-label="سبد خرید">
+      <div class="offcanvas-header">
+        <h2>سبد خرید</h2>
+        <button type="button" class="icon" data-act="close" aria-label="بستن" title="بستن">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body" data-cart></div>
+    </aside>
+    <!-- DJANGO BLOCK: content -->
+    <main id="content" class="wrap">
+      <nav class="crumb" aria-label="مسیر صفحه">
+        <a href="./index.html">خانه</a>
+        /
+        <a href="./shop.html">فروشگاه</a>
+        / دسته‌بندی محصولات
+      </nav>
+      <h1>دسته‌بندی محصولات</h1>
+      <p class="description">محصولات بازارینو را بر اساس قیمت، برند و ویژگی‌های دلخواه مقایسه کنید.</p>
+      <form method="get" class="listing">
+        <aside class="offcanvas-lg offcanvas-start" id="filters" aria-label="فیلترها" tabindex="-1">
+          <div class="offcanvas-body">
+            <div class="heading">
+              <h2>فیلترها</h2>
+              <a href="./shop.html">پاک کردن همه</a>
+              <button
+                type="button"
+                class="icon d-lg-none"
+                data-bs-dismiss="offcanvas"
+                data-bs-target="#filters"
+                aria-label="بستن"
+              >
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+              </button>
+            </div>
+            <label>
+              جستجو در نتایج
+              <input name="q" type="search">
+            </label>
+            <details open>
+              <summary>گروه کالا</summary>
+              <label>
+                دسته‌بندی
+                <select name="cat">
+                  <option value="">همه</option>
+                  <option>موبایل</option>
+                  <option>لپ‌تاپ</option>
+                  <option>صوتی و تصویری</option>
+                  <option>ساعت هوشمند</option>
+                  <option>مد و پوشاک</option>
+                  <option>کیف و اکسسوری</option>
+                  <option>زیبایی و سلامت</option>
+                  <option>خانه و آشپزخانه</option>
+                </select>
+              </label>
+              <label>
+                نوع محصول
+                <select name="sub">
+                  <option value="">همه</option>
+                  <option>گوشی</option>
+                  <option>لپ‌تاپ</option>
+                  <option>هدفون</option>
+                  <option>ساعت</option>
+                  <option>کفش</option>
+                  <option>کیف</option>
+                  <option>ادوپرفیوم</option>
+                  <option>اسپرسوساز</option>
+                  <option>اسپیکر</option>
+                  <option>هندزفری</option>
+                  <option>دوربین</option>
+                  <option>کوله‌پشتی</option>
+                  <option>مخلوط‌کن</option>
+                  <option>عینک</option>
+                  <option>فلاسک</option>
+                </select>
+              </label>
+              <label>
+                برند
+                <select name="brand">
+                  <option value="">همه</option>
+                  <option>اپل</option>
+                  <option>ایسوس</option>
+                  <option>سونی</option>
+                  <option>نایک</option>
+                  <option>چرم مشهد</option>
+                  <option>گوچی</option>
+                  <option>دلونگی</option>
+                  <option>جی بی ال</option>
+                  <option>سامسونگ</option>
+                  <option>فیلیپس</option>
+                  <option>ری‌بن</option>
+                  <option>استنلی</option>
+                </select>
+              </label>
+            </details>
+            <details>
+              <summary>قیمت (تومان)</summary>
+              <label>
+                از
+                <input type="text" name="min" inputmode="numeric">
+              </label>
+              <label>
+                تا
+                <input type="text" name="max" inputmode="numeric">
+              </label>
+            </details>
+            <details>
+              <summary>ویژگی‌ها</summary>
+              <label>
+                رنگ
+                <select name="color">
+                  <option value="">همه</option>
+                  <option>تیتانیومی</option>
+                  <option>مشکی</option>
+                  <option>نقره‌ای</option>
+                  <option>کرم</option>
+                  <option>نارنجی</option>
+                  <option>سبز</option>
+                  <option>صورتی</option>
+                  <option>سفید</option>
+                  <option>آبی</option>
+                  <option>قهوه‌ای</option>
+                  <option>قرمز</option>
+                </select>
+              </label>
+              <label>
+                اندازه
+                <select name="size">
+                  <option value="">همه</option>
+                  <option>۴۰</option>
+                  <option>۴۱</option>
+                  <option>۴۲</option>
+                </select>
+              </label>
+              <label>
+                مشخصات
+                <select name="spec">
+                  <option value="">همه</option>
+                  <option>۱۲۸ گیگابایت</option>
+                  <option>رم ۱۶ گیگابایت</option>
+                  <option>حذف نویز فعال</option>
+                  <option>نمایشگر ۴۹ میلی‌متری</option>
+                  <option>زیره انعطاف‌پذیر</option>
+                  <option>چرم طبیعی</option>
+                  <option>۱۰۰ میلی‌لیتر</option>
+                  <option>فشار ۱۵ بار</option>
+                  <option>ضد آب</option>
+                  <option>حسگر فول فریم</option>
+                  <option>ظرفیت ۲۲ لیتر</option>
+                  <option>۲۵۶ گیگابایت</option>
+                  <option>توان ۸۰۰ وات</option>
+                  <option>محافظ فرابنفش</option>
+                  <option>گنجایش یک لیتر</option>
+                </select>
+              </label>
+              <label>
+                حداقل امتیاز
+                <select name="rate">
+                  <option value="">همه</option>
+                  <option>۴</option>
+                  <option>۴٫۵</option>
+                  <option>۴٫۸</option>
+                </select>
+              </label>
+            </details>
+            <label>
+              <input type="checkbox" name="available" value="1">
+              فقط موجود
+            </label>
+            <label>
+              <input type="checkbox" name="off" value="1">
+              فقط تخفیف‌دار
+            </label>
+            <button class="primary" type="submit">اعمال فیلترها</button>
+          </div>
+        </aside>
+        <div>
+          <div class="toolbar">
+            <button class="mob" type="button" data-bs-toggle="offcanvas" data-bs-target="#filters">
+              <i class="bi bi-sliders" aria-hidden="true"></i>
+              فیلتر
+            </button>
+            <select name="sort" aria-label="مرتب‌سازی">
+              <option value="">مرتبط‌ترین</option>
+              <option value="new">جدیدترین</option>
+              <option value="sales">پرفروش‌ترین</option>
+              <option value="low">ارزان‌ترین</option>
+              <option value="high">گران‌ترین</option>
+              <option value="rate">محبوب‌ترین</option>
+            </select>
+            <span data-total></span>
+            <button type="button" class="icon" data-act="grid" aria-label="شبکه‌ای" title="شبکه‌ای">
+              <i class="bi bi-grid" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="icon" data-act="list" aria-label="فهرست" title="فهرست">
+              <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="chips"></div>
+          <div class="grid results">
+            <!-- DJANGO LOOP: products -->
+            <article class="product-card" data-product-id="0">
+              <div class="media-box">
+                <b class="badge-off">۱۰٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/0.html">
+                  <img
+                    src="./static/shop/images/0.webp"
+                    width="480"
+                    height="480"
+                    alt="گوشی موبایل اپل آیفون ۱۵ پرو"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                اپل
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۹ (۱۲۶)
+                </span>
+              </small>
+              <h3><a href="./products/0.html">گوشی موبایل اپل آیفون ۱۵ پرو</a></h3>
+              <small>موجود · تیتانیومی، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۶۸٬۹۰۰٬۰۰۰ تومان</del>
+                  <data value="62010000">۶۲٬۰۱۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="1">
+              <div class="media-box">
+                <b class="badge-off">۱۲٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/1.html">
+                  <img
+                    src="./static/shop/images/1.webp"
+                    width="480"
+                    height="480"
+                    alt="لپ‌تاپ ایسوس ویووبوک ۱۵"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                ایسوس
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۸ (۱۲۰)
+                </span>
+              </small>
+              <h3><a href="./products/1.html">لپ‌تاپ ایسوس ویووبوک ۱۵</a></h3>
+              <small>موجود · نقره‌ای، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۴۲٬۵۰۰٬۰۰۰ تومان</del>
+                  <data value="37400000">۳۷٬۴۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="2">
+              <div class="media-box">
+                <b class="badge-off">۳۰٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./product-detail.html">
+                  <img
+                    src="./static/shop/images/2.webp"
+                    width="480"
+                    height="480"
+                    alt="هدفون بی‌سیم سونی مدل WH-1000XM5"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                سونی
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۷ (۱۱۴)
+                </span>
+              </small>
+              <h3><a href="./product-detail.html">هدفون بی‌سیم سونی مدل WH-1000XM5</a></h3>
+              <small>موجود · کرم، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۱۸٬۵۰۰٬۰۰۰ تومان</del>
+                  <data value="12950000">۱۲٬۹۵۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="3">
+              <div class="media-box">
+                <b class="badge-off">۱۵٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/3.html">
+                  <img
+                    src="./static/shop/images/3.webp"
+                    width="480"
+                    height="480"
+                    alt="ساعت هوشمند اپل واچ اولترا ۲"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                اپل
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۶ (۱۰۸)
+                </span>
+              </small>
+              <h3><a href="./products/3.html">ساعت هوشمند اپل واچ اولترا ۲</a></h3>
+              <small>تنها ۲ عدد باقی مانده · نارنجی، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۳۹٬۵۰۰٬۰۰۰ تومان</del>
+                  <data value="33575000">۳۳٬۵۷۵٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="4">
+              <div class="media-box">
+                <b class="badge-off">۲۰٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/4.html">
+                  <img
+                    src="./static/shop/images/4.webp"
+                    width="480"
+                    height="480"
+                    alt="کفش دویدن نایک پگاسوس"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                نایک
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۵ (۱۰۲)
+                </span>
+              </small>
+              <h3><a href="./products/4.html">کفش دویدن نایک پگاسوس</a></h3>
+              <small>موجود · سبز، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۶٬۴۰۰٬۰۰۰ تومان</del>
+                  <data value="5120000">۵٬۱۲۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="5">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/5.html">
+                  <img
+                    src="./static/shop/images/5.webp"
+                    width="480"
+                    height="480"
+                    alt="کیف دستی چرمی مدل لیندا"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                چرم مشهد
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۹ (۹۶)
+                </span>
+              </small>
+              <h3><a href="./products/5.html">کیف دستی چرمی مدل لیندا</a></h3>
+              <small>موجود · کرم</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="4200000">۴٬۲۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="6">
+              <div class="media-box">
+                <b class="badge-off">۱۵٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/6.html">
+                  <img
+                    src="./static/shop/images/6.webp"
+                    width="480"
+                    height="480"
+                    alt="ادوپرفیوم زنانه بلوم"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                گوچی
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۸ (۹۰)
+                </span>
+              </small>
+              <h3><a href="./products/6.html">ادوپرفیوم زنانه بلوم</a></h3>
+              <small>موجود · صورتی</small>
+              <div class="cost">
+                <div>
+                  <del>۷٬۸۰۰٬۰۰۰ تومان</del>
+                  <data value="6630000">۶٬۶۳۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="7">
+              <div class="media-box">
+                <b class="badge-off">۲۰٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/7.html">
+                  <img
+                    src="./static/shop/images/7.webp"
+                    width="480"
+                    height="480"
+                    alt="اسپرسوساز دلونگی مدل ددیکا"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                دلونگی
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۷ (۸۴)
+                </span>
+              </small>
+              <h3><a href="./products/7.html">اسپرسوساز دلونگی مدل ددیکا</a></h3>
+              <small>موجود · نقره‌ای</small>
+              <div class="cost">
+                <div>
+                  <del>۱۶٬۳۰۰٬۰۰۰ تومان</del>
+                  <data value="13040000">۱۳٬۰۴۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="8">
+              <div class="media-box">
+                <b class="badge-off">۲۵٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/8.html">
+                  <img
+                    src="./static/shop/images/8.webp"
+                    width="480"
+                    height="480"
+                    alt="اسپیکر قابل حمل جی بی ال فلیپ ۶"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                جی بی ال
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۶ (۷۸)
+                </span>
+              </small>
+              <h3><a href="./products/8.html">اسپیکر قابل حمل جی بی ال فلیپ ۶</a></h3>
+              <small>موجود · نارنجی، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۵٬۸۰۰٬۰۰۰ تومان</del>
+                  <data value="4350000">۴٬۳۵۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="9">
+              <div class="media-box">
+                <b class="badge-off">۱۰٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/9.html">
+                  <img
+                    src="./static/shop/images/9.webp"
+                    width="480"
+                    height="480"
+                    alt="هندزفری بلوتوثی ایرپاد پرو ۲"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                اپل
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۵ (۷۲)
+                </span>
+              </small>
+              <h3><a href="./products/9.html">هندزفری بلوتوثی ایرپاد پرو ۲</a></h3>
+              <small>موجود · سفید</small>
+              <div class="cost">
+                <div>
+                  <del>۱۴٬۹۰۰٬۰۰۰ تومان</del>
+                  <data value="13410000">۱۳٬۴۱۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="10">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/10.html">
+                  <img
+                    src="./static/shop/images/10.webp"
+                    width="480"
+                    height="480"
+                    alt="دوربین بدون آینه سونی آلفا"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                سونی
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۹ (۶۶)
+                </span>
+              </small>
+              <h3><a href="./products/10.html">دوربین بدون آینه سونی آلفا</a></h3>
+              <small>ناموجود · مشکی</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="92000000">۹۲٬۰۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید" disabled>
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="11">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/11.html">
+                  <img
+                    src="./static/shop/images/11.webp"
+                    width="480"
+                    height="480"
+                    alt="کوله‌پشتی روزمره کلاسیک"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                نایک
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۸ (۶۰)
+                </span>
+              </small>
+              <h3><a href="./products/11.html">کوله‌پشتی روزمره کلاسیک</a></h3>
+              <small>موجود · آبی، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="2300000">۲٬۳۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="12">
+              <div class="media-box">
+                <b class="badge-off">۵٪</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/12.html">
+                  <img
+                    src="./static/shop/images/12.webp"
+                    width="480"
+                    height="480"
+                    alt="گوشی سامسونگ گلکسی A55"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                سامسونگ
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۷ (۵۴)
+                </span>
+              </small>
+              <h3><a href="./products/12.html">گوشی سامسونگ گلکسی A55</a></h3>
+              <small>موجود · آبی، مشکی</small>
+              <div class="cost">
+                <div>
+                  <del>۲۴٬۸۰۰٬۰۰۰ تومان</del>
+                  <data value="23560000">۲۳٬۵۶۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="13">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/13.html">
+                  <img
+                    src="./static/shop/images/13.webp"
+                    width="480"
+                    height="480"
+                    alt="مخلوط‌کن پارچ شیشه‌ای"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                فیلیپس
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۶ (۴۸)
+                </span>
+              </small>
+              <h3><a href="./products/13.html">مخلوط‌کن پارچ شیشه‌ای</a></h3>
+              <small>موجود · سفید</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="4650000">۴٬۶۵۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="14">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/14.html">
+                  <img
+                    src="./static/shop/images/14.webp"
+                    width="480"
+                    height="480"
+                    alt="عینک آفتابی گرد کلاسیک"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                ری‌بن
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۵ (۴۲)
+                </span>
+              </small>
+              <h3><a href="./products/14.html">عینک آفتابی گرد کلاسیک</a></h3>
+              <small>موجود · قهوه‌ای</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="3900000">۳٬۹۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <article class="product-card" data-product-id="15">
+              <div class="media-box">
+                <b class="fresh">جدید</b>
+                <button type="button" class="icon" data-act="wish" aria-label="علاقه‌مندی" title="علاقه‌مندی">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="./products/15.html">
+                  <img
+                    src="./static/shop/images/15.webp"
+                    width="480"
+                    height="480"
+                    alt="فلاسک سفری استیل"
+                    loading="lazy"
+>
+                </a>
+                <div class="tools">
+                  <button type="button" class="icon" data-act="quick" aria-label="نمایش سریع" title="نمایش سریع">
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="icon" data-act="compare" aria-label="مقایسه" title="مقایسه">
+                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <small>
+                استنلی
+                <span>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  ۴.۹ (۳۶)
+                </span>
+              </small>
+              <h3><a href="./products/15.html">فلاسک سفری استیل</a></h3>
+              <small>موجود · قرمز</small>
+              <div class="cost">
+                <div>
+                  <del></del>
+                  <data value="2800000">۲٬۸۰۰٬۰۰۰ تومان</data>
+                </div>
+                <button type="button" data-act="add" class="icon" aria-label="افزودن به سبد خرید">
+                  <i class="bi bi-bag-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+            <!-- END DJANGO LOOP: products -->
+          </div>
+          <nav class="pager" aria-label="صفحات">
+            <a href="?page=1">۱</a>
+            <a href="?page=2">۲</a>
+          </nav>
+        </div>
+      </form>
+    </main>
+    <!-- END DJANGO BLOCK: content -->
+    <!-- DJANGO INCLUDE: footer -->
+    <footer>
+      <div class="wrap">
+        <div class="heading">
+          <a class="logo" href="./index.html">
+            <img src="./static/shop/images/logo.svg" width="45" height="45" alt="">
+            بازارینو
+          </a>
+          <a href="#top">
+            بازگشت به بالا
+            <i class="bi bi-arrow-up" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="row gy-4">
+          <div class="col-md-4">
+            بازارینو، فروشگاه آنلاین کالاهای دیجیتال، مد و خانه. با مقایسه ویژگی‌ها و بررسی نظر خریداران، راحت‌تر
+            انتخاب کنید.
+            <address>
+              پشتیبانی هر روز از ۹ تا ۲۱
+              <a href="tel:02191000000"><bdi>۰۲۱‑۹۱۰۰۰۰۰۰</bdi></a>
+            </address>
+            <a href="https://www.instagram.com/" aria-label="اینستاگرام">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://t.me/" aria-label="تلگرام"><i class="bi bi-telegram" aria-hidden="true"></i></a>
+          </div>
+          <div class="col-6 col-md-2">
+            <h3>خدمات مشتریان</h3>
+            <a href="./pages/faq.html">سوالات متداول</a>
+            <a href="./pages/shipping.html">روش‌های ارسال</a>
+            <a href="./pages/returns.html">بازگشت کالا</a>
+            <a href="./account/orders.html">پیگیری سفارش</a>
+            <a href="./compare.html">مقایسه کالا</a>
+          </div>
+          <div class="col-6 col-md-2">
+            <h3>همراه بازارینو</h3>
+            <a href="./pages/about.html">درباره ما</a>
+            <a href="./pages/contact.html">تماس با ما</a>
+            <a href="./pages/terms.html">قوانین خرید</a>
+            <a href="./pages/privacy.html">حریم خصوصی</a>
+            <a href="./account/dashboard.html">حساب من</a>
+          </div>
+          <div class="col-md-4">
+            <h3>از تخفیف‌ها باخبر شوید</h3>
+            <form method="post" data-form="demo" novalidate>
+              <!-- DJANGO: csrf_token -->
+              <label>
+                ایمیل
+                <input name="email" type="email" required dir="ltr" autocomplete="email">
+              </label>
+              <button class="primary" type="submit">عضویت</button>
+              <p role="status"></p>
+            </form>
+          </div>
+        </div>
+        <!-- جایگاه نماد اعتماد و درگاه پرداخت -->
+        <hr>
+        تمامی حقوق برای بازارینو محفوظ است. اطلاعات فروشگاه نمونه است.
+      </div>
+    </footer>
+    <dialog aria-label="جزئیات">
+      <button type="button" class="icon" data-act="dialog" aria-label="بستن" title="بستن">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+      <div class="dialog-body"></div>
+    </dialog>
+    <div class="notice" role="status"></div>
+  </body>
+</html>
